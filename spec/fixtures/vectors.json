@@ -1,0 +1,32 @@
+{
+  "seed": "0707070707070707070707070707070707070707070707070707070707070707",
+  "ed_public": "6kpsY-KcUgq-9VB7Ey7F-ZVHdq6-vnuSQh7qaRRG0iw",
+  "x_public": "E75P6uryBMf9M1j8nAByGIHRdCeBKCJ-xnTzf3_pe20",
+  "device_id": "fe812c12f3ab4ce6ac5db69ac352f906",
+  "fingerprint": "fe81 2c12 f3ab 4ce6",
+  "hello": {
+    "nonce": "bm9uY2U",
+    "sig": "MbwaO75ieUVAknA41yarBMLdpZ8V0jqkDWWEEC4gjat9TUDug03pFeL9Zdn_Et-zdauILHAAJ3byMANSk8vFBg"
+  },
+  "pair_key": {
+    "code": "code123",
+    "key": "bb3eafdfde778b2f38e334e589aa085114b86a71e25e2eea23ce193a1f07990c",
+    "shared": "0909090909090909090909090909090909090909090909090909090909090909"
+  },
+  "session_key": {
+    "a": "aaaa",
+    "b": "bbbb",
+    "key": "fc0c9b66ba74d98f533640339389c7da06b67fb25133848a9b71f608cff2119a",
+    "shared": "0909090909090909090909090909090909090909090909090909090909090909"
+  },
+  "seal": {
+    "aad": "AAAAAAAAACoAAAAgZmU4MTJjMTJmM2FiNGNlNmFjNWRiNjlhYzM1MmY5MDYAAAAgMGExYjJjM2Q0ZTVmNjA3MTgyOTNhNGI1YzZkN2U4Zjk",
+    "ct": "v-QEso0zjpO5eXt6n9YHaH_lXXOYuKuobFZMcjolpMvPHkA07A",
+    "from": "fe812c12f3ab4ce6ac5db69ac352f906",
+    "key": "0909090909090909090909090909090909090909090909090909090909090909",
+    "nonce": "BQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUF",
+    "plain": "{\"p\":5,\"t\":\"version\"}",
+    "seq": 42,
+    "to": "0a1b2c3d4e5f60718293a4b5c6d7e8f9"
+  }
+}

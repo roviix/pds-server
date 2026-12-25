@@ -1,0 +1,3410 @@
+{
+  "chains": [
+    {
+      "expect": {
+        "bootstrapping": false,
+        "members": {
+          "founder": "10ba682c8ad13513971e8b56881aab8b",
+          "head": "69ff27d9978809c6dac39c33a972cae2e9e2ae59ea47e1284fc49f62117cc0bc",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "len": 7,
+          "members": {
+            "10ba682c8ad13513971e8b56881aab8b": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 1,
+              "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+              "id": "10ba682c8ad13513971e8b56881aab8b",
+              "name": "创始机",
+              "role": "desk",
+              "via_recovery": false,
+              "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+            },
+            "56fae12f7716462746a3a802817ca762": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "b0066359d64f97eb279947feeb083a96",
+              "admitted_seq": 4,
+              "ed": "66cd608b928b88e50e0efeaa33faf1c43cefe07294b0b87e9fe0aba6a3cf7633",
+              "id": "56fae12f7716462746a3a802817ca762",
+              "name": "设备56fa",
+              "role": "mac",
+              "via_recovery": false,
+              "x": "ecececececececececececececececececececececececececececececececec"
+            },
+            "b0066359d64f97eb279947feeb083a96": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 2,
+              "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+              "face": "04d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4",
+              "id": "b0066359d64f97eb279947feeb083a96",
+              "name": "设备b006",
+              "role": "phone",
+              "via_recovery": false,
+              "x": "edededededededededededededededededededededededededededededededed"
+            }
+          },
+          "pds": null,
+          "relay": null
+        }
+      },
+      "name": "face_registered_rotated_withdrawn",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "",
+          "op": "face",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "",
+          "seq": 3,
+          "sig": "6IcV-NFQYmv3SKLRBWOk8rBpRpbCFZ04B2kAyBxphIQfNwwgJuc5jn1eM990vQyM_4-13TPEb2UmxKTpRJ-sAw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "04c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "56fae12f7716462746a3a802817ca762",
+          "ed": "66cd608b928b88e50e0efeaa33faf1c43cefe07294b0b87e9fe0aba6a3cf7633",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备56fa",
+          "op": "admit",
+          "prev": "8d0c32feb89f5ceead53ed71c0c38fac18145512a196807d64963acdd6944f3a",
+          "role": "mac",
+          "seq": 4,
+          "sig": "aot4blEfmgBvNuvxED0YYH3k6QSWM_ogIkQG5VZCoeXdSmqDo1rKoNBSQSBPDiwrCZyaeCqyTwoWZgUJMQRECw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "ecececececececececececececececececececececececececececececececec"
+        },
+        {
+          "by": "56fae12f7716462746a3a802817ca762",
+          "device": "56fae12f7716462746a3a802817ca762",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "",
+          "op": "face",
+          "prev": "b1c3c353846124bc1f0c73a778a06f0cec4666bf563c0fa049c7df2e7544479c",
+          "role": "",
+          "seq": 5,
+          "sig": "RxHwCSiOlaWYCNIhsCfL1SsEn7Cu17z0rAFG5pwJCBlmHG_2RlfhIqJ8KslrICehj85eas3ojc1xblqmpkDCDA",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "04d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "",
+          "op": "face",
+          "prev": "18ec5c25756ae28e4b769128a21baa1e31b65de556df662c309b531aed4fafcc",
+          "role": "",
+          "seq": 6,
+          "sig": "5n_NwSCF8-8atEUd3EKCu_Msm2DaZr0t3eLH41LdHMan3fSwN7czKc8SOax0MmUg19MsP45jS6woSuotea3SBg",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "04d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+        },
+        {
+          "by": "56fae12f7716462746a3a802817ca762",
+          "device": "56fae12f7716462746a3a802817ca762",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "",
+          "op": "face",
+          "prev": "e4a7d8e0d839ffe24630c74dc61ee4846c1c95a3048abaf898e9716380f7e2e3",
+          "role": "",
+          "seq": 7,
+          "sig": "bV0J-Gog2QdP3AfVCFHAqrtCrmcIH9qsV_1X2OxIWHk9ETvu-BOlF9OoGUdKiwLe054Rk-vAUuSl7P7T994RCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": ""
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 4 条：当面钥只能由那台控制端自己登记"
+      },
+      "name": "face_for_another_device",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "56fae12f7716462746a3a802817ca762",
+          "ed": "66cd608b928b88e50e0efeaa33faf1c43cefe07294b0b87e9fe0aba6a3cf7633",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备56fa",
+          "op": "admit",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "mac",
+          "seq": 3,
+          "sig": "pWmijyBWGRaLVdTIH938DTCcYqoB4wsdaXWyVMEFdJ3Gfx9_WkmaBnkXqP01RCA0mNiXN5FoyQolO7brw3_ZDQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "ecececececececececececececececececececececececececececececececec"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "56fae12f7716462746a3a802817ca762",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "",
+          "op": "face",
+          "prev": "855a716276314e7d51ac62bea4f5a3d70cd960626ae26f13097e9f3a12590751",
+          "role": "",
+          "seq": 4,
+          "sig": "g9d1IS65f5wcUTe8qkhsFFwnxO3UvmkZbP2S3dhieWXFJut_7SfB_VKUjP8TXlEUw32YvTCu_Te_5DpbdhSDBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "04c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 2 条：10ba682c8ad13513971e8b56881aab8b 的角色签不了当面钥"
+      },
+      "name": "face_by_desk",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "",
+          "op": "face",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "",
+          "seq": 2,
+          "sig": "YkEtPq9lRLxRfsPA5qX0YupWX-i8eLIttmnFEVJutA9RrGzk6OKHLNTv-iOAz8tVztY161TDxPsjBTKOVIGaBg",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "04c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 3 条：当面钥不是 SEC1 未压缩的 P-256 公钥"
+      },
+      "name": "face_compressed_key",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "",
+          "op": "face",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "",
+          "seq": 3,
+          "sig": "0aRA-lqHfz1i-htJI700Nb8FZ_HrZbD3_4JsdjfbScLSA27G9Wdmoz-h1zuOQ8ylPUpmBAixZSbMY0rQAxv5CA",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "02c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "bootstrapping": false,
+        "members": {
+          "founder": "10ba682c8ad13513971e8b56881aab8b",
+          "head": "21bec0a6766a418fbd34be12a669670f8c6d74ccec24509dc8633dd0176ecf9f",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "len": 7,
+          "members": {
+            "10ba682c8ad13513971e8b56881aab8b": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 1,
+              "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+              "id": "10ba682c8ad13513971e8b56881aab8b",
+              "name": "创始机",
+              "role": "desk",
+              "via_recovery": false,
+              "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+            },
+            "56fae12f7716462746a3a802817ca762": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "b0066359d64f97eb279947feeb083a96",
+              "admitted_seq": 4,
+              "ed": "66cd608b928b88e50e0efeaa33faf1c43cefe07294b0b87e9fe0aba6a3cf7633",
+              "id": "56fae12f7716462746a3a802817ca762",
+              "name": "设备56fa",
+              "role": "mac",
+              "via_recovery": false,
+              "x": "ecececececececececececececececececececececececececececececececec"
+            },
+            "b0066359d64f97eb279947feeb083a96": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 2,
+              "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+              "id": "b0066359d64f97eb279947feeb083a96",
+              "name": "设备b006",
+              "role": "phone",
+              "via_recovery": false,
+              "x": "edededededededededededededededededededededededededededededededed"
+            }
+          },
+          "pds": {
+            "read_key": "",
+            "seq": 7,
+            "url": ""
+          },
+          "relay": null
+        }
+      },
+      "name": "residence_hosted_rotated_then_local",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "https://pds.example",
+          "op": "pds",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "",
+          "seq": 3,
+          "sig": "ztZ5Z-t3dX4WGg10qQ8vagYiwmBen4eIOyTCQFj2vQ6lP22aSNpIFw-aIIgdL6wfcbIt8WDqoEU91aeeIV9SBA",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "56fae12f7716462746a3a802817ca762",
+          "ed": "66cd608b928b88e50e0efeaa33faf1c43cefe07294b0b87e9fe0aba6a3cf7633",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备56fa",
+          "op": "admit",
+          "prev": "71133c9e6f3d22d3ae08e44b2ef9e909b97a1e0b14d577b1be5804e564d0b1ba",
+          "role": "mac",
+          "seq": 4,
+          "sig": "YPZqGlUy7NoV6Eb9x2rgjzXahkr0jQHT3PvagqIG_R7GrXu3QXx56Pw-4utBv5i3t4L0BXIfceRnhf6Hc63GAg",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "ecececececececececececececececececececececececececececececececec"
+        },
+        {
+          "by": "56fae12f7716462746a3a802817ca762",
+          "device": "",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "https://pds.example",
+          "op": "pds",
+          "prev": "4f40f22f61ead85084c3f19969d1a8773447bda6ac8febb4799acd28654c55e7",
+          "role": "",
+          "seq": 5,
+          "sig": "FF2QVbCIuRD-H_2dFrdcFN3fOgy9BFLmMEc_P3dLvfNxeSXex_5_1t1CRkNFRNn3SWfD3rhJHT92z2WhhuGaBw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "http://127.0.0.1:8790",
+          "op": "pds",
+          "prev": "583321cc13c16b3e3d4fc66048a3e7ce0e6a0ca76ddab0f0cf6aa64dfca510a1",
+          "role": "",
+          "seq": 6,
+          "sig": "C43KtB0zcbL4nfD3U9TWbqZ8_JxqBwGGRvKTV22r7xMOwYfepQQRkSCsvV1d2kWpPlGhM_zC74sWoTXeRR0uDw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "",
+          "op": "pds",
+          "prev": "db36bd1554a5b2499b23a209c973a2a119ee87665de8340208d768423aba76cd",
+          "role": "",
+          "seq": 7,
+          "sig": "fmAa71OaTcVzmhSJdwVBLL4zDhx7etiBzFT5b042yDRgLEmVzjo01pjDKirBhNin__szAatv01nkW1DwnVikCg",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": ""
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 2 条：10ba682c8ad13513971e8b56881aab8b 的角色签不了住法"
+      },
+      "name": "residence_by_desk",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "https://pds.example",
+          "op": "pds",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "",
+          "seq": 2,
+          "sig": "ciKKGvFMBwClEfeIeLLQ6HvhaTVMvtmiVf1d8cOLX7KbIMS7418MUIHop3_2bpm3ejPczkhYAXykXVu9QAQzCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 4 条：7300c0ae1429cd153252736a781b78f4 的角色签不了住法"
+      },
+      "name": "residence_by_agent",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "7300c0ae1429cd153252736a781b78f4",
+          "ed": "20828bf5c5bdcacb684863336c202fb5599da48be5596615742170705beca9f7",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备7300",
+          "op": "admit",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "agent",
+          "seq": 3,
+          "sig": "J6vLq7N-RdewTkUhXSFTTo-n5wJkpBFUZgDQi9U7wpaIZZrbEKsYk9tehgagh-HAhlOTnJa90LZKBPl9gvicDw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "ebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebeb"
+        },
+        {
+          "by": "7300c0ae1429cd153252736a781b78f4",
+          "device": "",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "https://pds.example",
+          "op": "pds",
+          "prev": "50606c321569f035f6a23bbd4239727864f4afcbf0b597bac4767d797a341001",
+          "role": "",
+          "seq": 4,
+          "sig": "0ZIfdEXVrnZ01n3vMhzF88l48u5lTl7CFtSf4rf5CoAne4JNXIaUATUyQi-7nFBjwemG-58_etHXLfAerrhwCg",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 3 条：住法的地址与读钥要么都有、要么都没有"
+      },
+      "name": "residence_without_key",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "https://pds.example",
+          "op": "pds",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "",
+          "seq": 3,
+          "sig": "SD2IqTKB7oLGE7JlcylDJVekfYJGAUKALivBjDRlR5FkYquCCdvafoiUWaji4SAUP-iFStHFritk5S2PNimgDQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": ""
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 3 条：PDS 地址不对（http(s)://，不以 / 结尾，至多 256 个字节）"
+      },
+      "name": "residence_trailing_slash",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "https://pds.example/",
+          "op": "pds",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "",
+          "seq": 3,
+          "sig": "C5ItB-cpp04Jwt56fq929FL5CVC9nsTNObsFHbtAQsgCcJGtCw4PVOooPONK5E2z5vmJoehxLjBfnlxjbfkcCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 3 条：读钥不合法"
+      },
+      "name": "residence_bad_key",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "https://pds.example",
+          "op": "pds",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "",
+          "seq": 3,
+          "sig": "y1gy4GUS8qXFbv1zNZtiUrNZOnvB36BUtCmN2XMRKL7jI8I314qQ0LJKDVo0-RfwOMAeBvqXzWoKSBgWcz1qDw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1A1"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 3 条：住法记录只写地址与读钥"
+      },
+      "name": "residence_carries_a_device",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "https://pds.example",
+          "op": "pds",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "",
+          "seq": 3,
+          "sig": "CrpL18kE7q9NGgMig7A2f1_GqZqwRzNO-u-FtLv3hhv7jo7t8iMkoSF2xDV2aVN9JfOsNXNvo2svfoliWUKvBg",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "bootstrapping": false,
+        "members": {
+          "founder": "10ba682c8ad13513971e8b56881aab8b",
+          "head": "85e1cf542b7ec5d3c1e4caa65dd8346c86f32082b29342c092382a5bdd54b3af",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "len": 7,
+          "members": {
+            "10ba682c8ad13513971e8b56881aab8b": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 1,
+              "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+              "id": "10ba682c8ad13513971e8b56881aab8b",
+              "name": "创始机",
+              "role": "desk",
+              "via_recovery": false,
+              "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+            },
+            "56fae12f7716462746a3a802817ca762": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "b0066359d64f97eb279947feeb083a96",
+              "admitted_seq": 4,
+              "ed": "66cd608b928b88e50e0efeaa33faf1c43cefe07294b0b87e9fe0aba6a3cf7633",
+              "id": "56fae12f7716462746a3a802817ca762",
+              "name": "设备56fa",
+              "role": "mac",
+              "via_recovery": false,
+              "x": "ecececececececececececececececececececececececececececececececec"
+            },
+            "7300c0ae1429cd153252736a781b78f4": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "b0066359d64f97eb279947feeb083a96",
+              "admitted_seq": 5,
+              "ed": "20828bf5c5bdcacb684863336c202fb5599da48be5596615742170705beca9f7",
+              "id": "7300c0ae1429cd153252736a781b78f4",
+              "name": "设备7300",
+              "revoked_at": "2026-09-30T08:00:00Z",
+              "revoked_by": "7300c0ae1429cd153252736a781b78f4",
+              "revoked_seq": 7,
+              "role": "agent",
+              "via_recovery": false,
+              "x": "ebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebeb"
+            },
+            "b0066359d64f97eb279947feeb083a96": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 3,
+              "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+              "id": "b0066359d64f97eb279947feeb083a96",
+              "name": "设备b006",
+              "role": "phone",
+              "via_recovery": false,
+              "x": "edededededededededededededededededededededededededededededededed"
+            },
+            "d7e1e084be213b01e506852af8198b99": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "b0066359d64f97eb279947feeb083a96",
+              "admitted_seq": 6,
+              "ed": "d54207da194977dcf46adbfec2bc2e75b52d5a8a42184fedfdc00024f0e3e8da",
+              "id": "d7e1e084be213b01e506852af8198b99",
+              "name": "设备d7e1",
+              "role": "recovery",
+              "via_recovery": false
+            }
+          },
+          "pds": null,
+          "relay": "wss://relay.example/ws"
+        }
+      },
+      "name": "bootstrap_then_controllers",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "wss://relay.example/ws",
+          "op": "relay",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "",
+          "seq": 2,
+          "sig": "jJa2nNftcUrfPPySTIzaSmmSyMJ0g2qpdVVmsTFiPPjliUdhVsQ62T8-w6uKPlTrDICKGTW9arruZj7kFreFBA",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": ""
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "44ada23d94292bcfd8b565fc8c49a5a332bd4ddc87481bc455dcf0a80019999e",
+          "role": "phone",
+          "seq": 3,
+          "sig": "_5PJawEJfPefVQvuT-astdGApz_2_DeF_GA0HLRjy442l-I6FrVEzLKm1dYkp9IOQ75zINWfG9io3hnHaQP-Bg",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "56fae12f7716462746a3a802817ca762",
+          "ed": "66cd608b928b88e50e0efeaa33faf1c43cefe07294b0b87e9fe0aba6a3cf7633",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备56fa",
+          "op": "admit",
+          "prev": "aff15c913912ff83d257d087de4ddb6b3e5896c7c0638df901d28a1b75ca30f8",
+          "role": "mac",
+          "seq": 4,
+          "sig": "zIbI3E68EOCUDOTNObyKfro_NwPuLPHhXyrF2N0Bbr5NMoHNfsM0CVUtHZhWDXO5l4i9ikuj-evqBw5gawFHDw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "ecececececececececececececececececececececececececececececececec"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "7300c0ae1429cd153252736a781b78f4",
+          "ed": "20828bf5c5bdcacb684863336c202fb5599da48be5596615742170705beca9f7",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备7300",
+          "op": "admit",
+          "prev": "5bc6c2c3b08482155b2c14e0bfe0fecd85441caa4404e52851d217ec0d04ae8a",
+          "role": "agent",
+          "seq": 5,
+          "sig": "fe5lUJ45Ftx5h08sNIAQOX_mdSr6L0EUYMsW80wevfVxEgYH9v_H8eZ3UfzUXVFcHCn9Uvz2eUEDNUeMM0VBCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "ebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebeb"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "d7e1e084be213b01e506852af8198b99",
+          "ed": "d54207da194977dcf46adbfec2bc2e75b52d5a8a42184fedfdc00024f0e3e8da",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备d7e1",
+          "op": "admit",
+          "prev": "6a90a7102381b3b157d9059ad691fa46562dbedb4a9de47c1a3a313a3503276b",
+          "role": "recovery",
+          "seq": 6,
+          "sig": "BJz-BFi4-yjRFPQcSDPCf98SHxrC28fXs1_TLC_2e9HT1oH0PyoxXkmPz3KjEbDoPilmrYx_vN_1AJJuvvGlDw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": ""
+        },
+        {
+          "by": "7300c0ae1429cd153252736a781b78f4",
+          "device": "7300c0ae1429cd153252736a781b78f4",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "",
+          "op": "revoke",
+          "prev": "d789cc8945846f602038a2b3c81c3aed7bef6ecc65ea041dbd5a7084ce63a229",
+          "role": "",
+          "seq": 7,
+          "sig": "g_LEQi6GOhZBJZT_ZbaXGesuD6zNhsy36PqvuhWQ6IyhAx0FHEOe9dfXnEDPLagX76VJbTIEacKCquvG4l-WCA",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": ""
+        }
+      ]
+    },
+    {
+      "expect": {
+        "bootstrapping": false,
+        "members": {
+          "founder": "10ba682c8ad13513971e8b56881aab8b",
+          "head": "e15dfeb45e33c6d3377af8731d7306bc6bb1a9d65d2b6c5e42202e5131c051c2",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "len": 3,
+          "members": {
+            "10ba682c8ad13513971e8b56881aab8b": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 1,
+              "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+              "id": "10ba682c8ad13513971e8b56881aab8b",
+              "name": "创始机",
+              "role": "desk",
+              "via_recovery": false,
+              "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+            },
+            "138dfa227234ea5fcb4f525d998e3bed": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 2,
+              "ed": "31f3322d4923d36c41c109bdb0099193187bed99942096e4926a24c77efd0d2f",
+              "id": "138dfa227234ea5fcb4f525d998e3bed",
+              "name": "设备138d",
+              "role": "desk",
+              "via_recovery": false,
+              "x": "e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6"
+            },
+            "b0066359d64f97eb279947feeb083a96": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "138dfa227234ea5fcb4f525d998e3bed",
+              "admitted_seq": 3,
+              "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+              "id": "b0066359d64f97eb279947feeb083a96",
+              "name": "设备b006",
+              "role": "phone",
+              "via_recovery": false,
+              "x": "edededededededededededededededededededededededededededededededed"
+            }
+          },
+          "pds": null,
+          "relay": null
+        }
+      },
+      "name": "two_desks_bootstrap",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "138dfa227234ea5fcb4f525d998e3bed",
+          "ed": "31f3322d4923d36c41c109bdb0099193187bed99942096e4926a24c77efd0d2f",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备138d",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "desk",
+          "seq": 2,
+          "sig": "umOee73bW_WOmazPvW0RMiCC9OzSEJi3OJQ9VOXMfqLBG3cTkI1itPMWpY0RrGUIkleWbj3zeweyX1U4uBssAw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6"
+        },
+        {
+          "by": "138dfa227234ea5fcb4f525d998e3bed",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "f218b01a0c4f9e02998aebbc66a4698e29ac712295fa8d2fbd84c55403756b37",
+          "role": "phone",
+          "seq": 3,
+          "sig": "4cOUNaGytJslbBydY2nJ7rEDkvHQhEKq2dLquBRXczBV_7ZjLGWh_ytok7l-l19oMFJU0GZV6b9MrRdxgsJsAg",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "bootstrapping": false,
+        "members": {
+          "founder": "10ba682c8ad13513971e8b56881aab8b",
+          "head": "d8777b7910c219c57689e3649760ebe979e99d900062628d78d6af51a7cb4500",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "len": 3,
+          "members": {
+            "10ba682c8ad13513971e8b56881aab8b": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 1,
+              "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+              "id": "10ba682c8ad13513971e8b56881aab8b",
+              "name": "创始机",
+              "revoked_at": "2026-09-30T08:00:00Z",
+              "revoked_by": "10ba682c8ad13513971e8b56881aab8b",
+              "revoked_seq": 3,
+              "role": "desk",
+              "via_recovery": false,
+              "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+            },
+            "b0066359d64f97eb279947feeb083a96": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 2,
+              "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+              "id": "b0066359d64f97eb279947feeb083a96",
+              "name": "设备b006",
+              "role": "phone",
+              "via_recovery": false,
+              "x": "edededededededededededededededededededededededededededededededed"
+            }
+          },
+          "pds": null,
+          "relay": null
+        }
+      },
+      "name": "desk_leaves",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "",
+          "op": "revoke",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "",
+          "seq": 3,
+          "sig": "BYopK02zavxB6sW31g2J_b7jh3RfOu4oIWTpTrnWZFoLjfm3hXohGGtmhvzNPS0Ka0KFug8UbSJ3idLfwijYBw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": ""
+        }
+      ]
+    },
+    {
+      "expect": {
+        "bootstrapping": false,
+        "members": {
+          "founder": "b0066359d64f97eb279947feeb083a96",
+          "head": "2a322d1eb8f8ae8e152f29cee41be99f8c550d58ab647827f7f71be681081545",
+          "home_id": "1d53a8b35e1525168b7d154c8538356b",
+          "len": 4,
+          "members": {
+            "10ba682c8ad13513971e8b56881aab8b": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "b0066359d64f97eb279947feeb083a96",
+              "admitted_seq": 2,
+              "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+              "id": "10ba682c8ad13513971e8b56881aab8b",
+              "name": "设备10ba",
+              "role": "desk",
+              "via_recovery": false,
+              "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+            },
+            "b0066359d64f97eb279947feeb083a96": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "b0066359d64f97eb279947feeb083a96",
+              "admitted_seq": 1,
+              "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+              "id": "b0066359d64f97eb279947feeb083a96",
+              "name": "创始机",
+              "role": "phone",
+              "via_recovery": false,
+              "x": "edededededededededededededededededededededededededededededededed"
+            }
+          },
+          "pds": null,
+          "relay": "ws://127.0.0.1:8787/ws"
+        }
+      },
+      "name": "phone_founds",
+      "records": [
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "phone",
+          "seq": 1,
+          "sig": "VRGihlxmrLo7dvYLjyR9LIneztHJe4DaU3loeLrD92oqZd32T6QLJmNi-1-SRnuaCxSXjE-0xsMTOAd0-ZqzAA",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "1d53a8b35e1525168b7d154c8538356b",
+          "name": "设备10ba",
+          "op": "admit",
+          "prev": "1d53a8b35e1525168b7d154c8538356bfe8af91f1cbb328ffca81f4cdc6a177e",
+          "role": "desk",
+          "seq": 2,
+          "sig": "STaW_Y4rGUUqT9FxGay9Pa_b4iloicjyM5PHUQI8EYXqHVAJbKpW_RNalfns_kTgw-R_lJjzLDshftEMPrLNDg",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "",
+          "ed": "",
+          "home_id": "1d53a8b35e1525168b7d154c8538356b",
+          "name": "wss://relay.example/ws",
+          "op": "relay",
+          "prev": "be6479e501e3e0cfe25165e9f2f00a1ab603aa80bde196bb994e487ed0470c7e",
+          "role": "",
+          "seq": 3,
+          "sig": "QIh4kxkhhgtaaR2nq7BoelLD58at0yk0JdH1t1NPmmyOEtihSKcJNm9E-ORMpu6FqVMxj81M3fN22aVQL8P4CQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": ""
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "",
+          "ed": "",
+          "home_id": "1d53a8b35e1525168b7d154c8538356b",
+          "name": "ws://127.0.0.1:8787/ws",
+          "op": "relay",
+          "prev": "4084d0657c0f10143599d9bbc2279e98d23542bcbbdf59325f004d58f6569f4d",
+          "role": "",
+          "seq": 4,
+          "sig": "FBmJyTFcNILnPv1xdjZI26OptwGiiQUd4gWECSjNic1WRhTzYqhvkHI-IrkPgrIGl3AZdTGvGAQX4Wurmqm2BA",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": ""
+        }
+      ]
+    },
+    {
+      "expect": {
+        "bootstrapping": false,
+        "members": {
+          "founder": "10ba682c8ad13513971e8b56881aab8b",
+          "head": "0e60e611bae51b97bea2cbfd514c3a762a7622df34320300e1c0c2d197641a34",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "len": 5,
+          "members": {
+            "10ba682c8ad13513971e8b56881aab8b": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 1,
+              "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+              "id": "10ba682c8ad13513971e8b56881aab8b",
+              "name": "创始机",
+              "role": "desk",
+              "via_recovery": false,
+              "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+            },
+            "56fae12f7716462746a3a802817ca762": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "b0066359d64f97eb279947feeb083a96",
+              "admitted_seq": 3,
+              "ed": "66cd608b928b88e50e0efeaa33faf1c43cefe07294b0b87e9fe0aba6a3cf7633",
+              "id": "56fae12f7716462746a3a802817ca762",
+              "name": "设备56fa",
+              "role": "mac",
+              "via_recovery": false,
+              "x": "ecececececececececececececececececececececececececececececececec"
+            },
+            "b0066359d64f97eb279947feeb083a96": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "56fae12f7716462746a3a802817ca762",
+              "admitted_seq": 5,
+              "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+              "id": "b0066359d64f97eb279947feeb083a96",
+              "name": "设备b006",
+              "role": "phone",
+              "via_recovery": false,
+              "x": "edededededededededededededededededededededededededededededededed"
+            }
+          },
+          "pds": null,
+          "relay": null
+        }
+      },
+      "name": "readmitted_key",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "56fae12f7716462746a3a802817ca762",
+          "ed": "66cd608b928b88e50e0efeaa33faf1c43cefe07294b0b87e9fe0aba6a3cf7633",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备56fa",
+          "op": "admit",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "mac",
+          "seq": 3,
+          "sig": "pWmijyBWGRaLVdTIH938DTCcYqoB4wsdaXWyVMEFdJ3Gfx9_WkmaBnkXqP01RCA0mNiXN5FoyQolO7brw3_ZDQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "ecececececececececececececececececececececececececececececececec"
+        },
+        {
+          "by": "56fae12f7716462746a3a802817ca762",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "",
+          "op": "revoke",
+          "prev": "855a716276314e7d51ac62bea4f5a3d70cd960626ae26f13097e9f3a12590751",
+          "role": "",
+          "seq": 4,
+          "sig": "9wpG70YNMPTTqCYsSJalXurt2xQ4ytoXuRXPuXd9lHekqcEZb28CCZ_9xg_g5D5DMHTOYm2k2SBgBWa621ngDg",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": ""
+        },
+        {
+          "by": "56fae12f7716462746a3a802817ca762",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "6b91dde6855dee76a5018aac7c75ba9c8f876a331630b3531b165d62593bd451",
+          "role": "phone",
+          "seq": 5,
+          "sig": "Xy8I5FJmRn9x4Wcx5NZ8BXSAPZIIXv6IkxW4G5mt4Ry0S5-E3y2jsrsImc8Tr4NMDZA709B69WHZrAF1V6MXDA",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "bootstrapping": false,
+        "members": {
+          "founder": "10ba682c8ad13513971e8b56881aab8b",
+          "head": "0d3a411e669cf14a814557fa8c7eb1cc05de0c6af004874a5112673eb42a13a0",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "len": 3,
+          "members": {
+            "10ba682c8ad13513971e8b56881aab8b": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 1,
+              "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+              "id": "10ba682c8ad13513971e8b56881aab8b",
+              "name": "创始机",
+              "role": "desk",
+              "via_recovery": false,
+              "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+            },
+            "168c59a54a0d5b6c6286758f1577df67": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "b0066359d64f97eb279947feeb083a96",
+              "admitted_seq": 3,
+              "ed": "511c34a1a2cb521df16bb246b8de8e7997ce235c7e76b22a3d7503a24819dd8a",
+              "id": "168c59a54a0d5b6c6286758f1577df67",
+              "name": "设备168c",
+              "role": "toaster",
+              "via_recovery": false,
+              "x": "e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9"
+            },
+            "b0066359d64f97eb279947feeb083a96": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 2,
+              "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+              "id": "b0066359d64f97eb279947feeb083a96",
+              "name": "设备b006",
+              "role": "phone",
+              "via_recovery": false,
+              "x": "edededededededededededededededededededededededededededededededed"
+            }
+          },
+          "pds": null,
+          "relay": null
+        }
+      },
+      "name": "unknown_role_joins",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "168c59a54a0d5b6c6286758f1577df67",
+          "ed": "511c34a1a2cb521df16bb246b8de8e7997ce235c7e76b22a3d7503a24819dd8a",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备168c",
+          "op": "admit",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "toaster",
+          "seq": 3,
+          "sig": "qJKLDpZ-oGYMfiQyOGOOS2MvACCL1gP8TxJavVfYpO1jruUgohplGhk4VmpxZV09L1Ise381Kg_7j25KBQB_Dg",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "bootstrapping": false,
+        "members": {
+          "founder": "10ba682c8ad13513971e8b56881aab8b",
+          "head": "e92cdd35e5123db2b24bf2cb59ddbff50e21fc27ff0a66409df519ca3a58f0ea",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "len": 5,
+          "members": {
+            "10ba682c8ad13513971e8b56881aab8b": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 1,
+              "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+              "id": "10ba682c8ad13513971e8b56881aab8b",
+              "name": "创始机",
+              "role": "desk",
+              "via_recovery": false,
+              "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+            },
+            "138dfa227234ea5fcb4f525d998e3bed": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "d7e1e084be213b01e506852af8198b99",
+              "admitted_seq": 4,
+              "ed": "31f3322d4923d36c41c109bdb0099193187bed99942096e4926a24c77efd0d2f",
+              "id": "138dfa227234ea5fcb4f525d998e3bed",
+              "name": "设备138d",
+              "role": "desk",
+              "via_recovery": true,
+              "x": "e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6"
+            },
+            "b0066359d64f97eb279947feeb083a96": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 2,
+              "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+              "id": "b0066359d64f97eb279947feeb083a96",
+              "name": "设备b006",
+              "revoked_at": "2026-09-30T08:00:00Z",
+              "revoked_by": "d7e1e084be213b01e506852af8198b99",
+              "revoked_seq": 5,
+              "role": "phone",
+              "via_recovery": false,
+              "x": "edededededededededededededededededededededededededededededededed"
+            },
+            "d7e1e084be213b01e506852af8198b99": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "b0066359d64f97eb279947feeb083a96",
+              "admitted_seq": 3,
+              "ed": "d54207da194977dcf46adbfec2bc2e75b52d5a8a42184fedfdc00024f0e3e8da",
+              "id": "d7e1e084be213b01e506852af8198b99",
+              "name": "设备d7e1",
+              "role": "recovery",
+              "via_recovery": false
+            }
+          },
+          "pds": null,
+          "relay": null
+        }
+      },
+      "name": "recovery_admits_and_revokes",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "d7e1e084be213b01e506852af8198b99",
+          "ed": "d54207da194977dcf46adbfec2bc2e75b52d5a8a42184fedfdc00024f0e3e8da",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备d7e1",
+          "op": "admit",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "recovery",
+          "seq": 3,
+          "sig": "CwdiIUQnGC7M6tvwDn71xi9dIDBufqMsTUSplW3kj4tJHkWVmin0AbofpuYbaKMZoiYfJEB8vu0dqt-D8hfiAQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": ""
+        },
+        {
+          "by": "d7e1e084be213b01e506852af8198b99",
+          "device": "138dfa227234ea5fcb4f525d998e3bed",
+          "ed": "31f3322d4923d36c41c109bdb0099193187bed99942096e4926a24c77efd0d2f",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备138d",
+          "op": "admit",
+          "prev": "c7547abec363173a50259f7663bee22aed9c287d4e0b89b96c3f2fc2d39f61f4",
+          "role": "desk",
+          "seq": 4,
+          "sig": "QDmy_29xYH62meogRbyfsmUQXoZkvOwVSzsNhwtKIj8QXwpllDdpHdUs1CfceiR1Xbm2Yz56s-UE3cnT8jQUCQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6e6"
+        },
+        {
+          "by": "d7e1e084be213b01e506852af8198b99",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "",
+          "op": "revoke",
+          "prev": "a1aa4a2b1f3def2f831c6d8a6238ea36f771ba45b8b9483ec6106d255d63ea5a",
+          "role": "",
+          "seq": 5,
+          "sig": "ig_1ljVbJHn8N06HLfz76YEwx2VXlvgU8bJB1uyKaZzW_Iwr53aGAQkDGxypyR3LUHp4nqaCl2J09kRRHwtwCg",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": ""
+        }
+      ]
+    },
+    {
+      "expect": {
+        "bootstrapping": false,
+        "members": {
+          "founder": "10ba682c8ad13513971e8b56881aab8b",
+          "head": "9b4173ae3754bc2adb7483848c6c6af47df94524ffe108a317a67a3574ad08e1",
+          "home_id": "033d3d8a5bac4dd19e923eff937c2a37",
+          "len": 5,
+          "members": {
+            "10ba682c8ad13513971e8b56881aab8b": {
+              "admitted_at": "2026-09-06T00:00:00Z",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 1,
+              "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+              "id": "10ba682c8ad13513971e8b56881aab8b",
+              "name": "创始机",
+              "role": "desk",
+              "via_recovery": false,
+              "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+            },
+            "56fae12f7716462746a3a802817ca762": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "e37abcd79efd08db94518a903952ffe9",
+              "admitted_seq": 5,
+              "ed": "66cd608b928b88e50e0efeaa33faf1c43cefe07294b0b87e9fe0aba6a3cf7633",
+              "id": "56fae12f7716462746a3a802817ca762",
+              "name": "设备56fa",
+              "role": "mac",
+              "via_recovery": false,
+              "x": "ecececececececececececececececececececececececececececececececec"
+            },
+            "b0066359d64f97eb279947feeb083a96": {
+              "admitted_at": "2026-09-06T00:01:00Z",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 2,
+              "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+              "id": "b0066359d64f97eb279947feeb083a96",
+              "name": "设备b006",
+              "revoked_at": "2026-09-06T00:02:00Z",
+              "revoked_by": "10ba682c8ad13513971e8b56881aab8b",
+              "revoked_seq": 4,
+              "role": "phone",
+              "via_recovery": false,
+              "x": "edededededededededededededededededededededededededededededededed"
+            },
+            "e37abcd79efd08db94518a903952ffe9": {
+              "admitted_at": "2026-09-06T00:01:00Z",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 3,
+              "ed": "31debe55d37c722768b137131caa6087080b2e0b60b94bd785d14575cfa498bc",
+              "id": "e37abcd79efd08db94518a903952ffe9",
+              "name": "设备e37a",
+              "role": "phone",
+              "via_recovery": false,
+              "x": "e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8"
+            }
+          },
+          "pds": null,
+          "relay": null
+        }
+      },
+      "name": "legacy_records_read_as_signed",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "9VFHx2B8rs50UAOVn9FspxqYBqErG4GcYdAOHsptwe5y-soxAEBq_E4o8QmJ7A3XlmybZ1E5u1p2t8BniL6ECA",
+          "ts": "2026-09-06T00:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "033d3d8a5bac4dd19e923eff937c2a37",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "033d3d8a5bac4dd19e923eff937c2a37107d1f4be726879475aaef676498f1fa",
+          "role": "phone",
+          "seq": 2,
+          "sig": "XOI5V_3WomWJfIHHur-clKsCIJxCqS-KF35AFIE3HwDfcsms6NL4Z8qzEu6K_2tiF3eZgEawr_Digs4enUBaDQ",
+          "ts": "2026-09-06T00:01:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "e37abcd79efd08db94518a903952ffe9",
+          "ed": "31debe55d37c722768b137131caa6087080b2e0b60b94bd785d14575cfa498bc",
+          "home_id": "033d3d8a5bac4dd19e923eff937c2a37",
+          "name": "设备e37a",
+          "op": "admit",
+          "prev": "8427e2dd54f0f7d6ef57617cecb3d4d8aef1fa6acaf2543563fe05adf5b270f9",
+          "role": "phone",
+          "seq": 3,
+          "sig": "krmhNngqb4U6tzDtTbRHCbmEd4aqHLkpOmO6NyPBpwRFP9VMe8nmwGLjTJJV8hDD8K1OhfcNc7VXKwCtAauBCA",
+          "ts": "2026-09-06T00:01:00Z",
+          "x": "e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "",
+          "home_id": "033d3d8a5bac4dd19e923eff937c2a37",
+          "name": "",
+          "op": "revoke",
+          "prev": "cf50eeec1f94912a9517c454cf6974e9f4f7fcdff94d64d85aa496fb81999602",
+          "role": "",
+          "seq": 4,
+          "sig": "4AlJXrYCNNfUM1ZW71Q6Wio3vp_j1hdXc4GHGkI6O1KD_ZTi5qnQPSMytuF4tW9V9qLcEKUDE3LSTnFsDXukAw",
+          "ts": "2026-09-06T00:02:00Z",
+          "x": ""
+        },
+        {
+          "by": "e37abcd79efd08db94518a903952ffe9",
+          "device": "56fae12f7716462746a3a802817ca762",
+          "ed": "66cd608b928b88e50e0efeaa33faf1c43cefe07294b0b87e9fe0aba6a3cf7633",
+          "home_id": "033d3d8a5bac4dd19e923eff937c2a37",
+          "name": "设备56fa",
+          "op": "admit",
+          "prev": "f3761b5aa21c9ff8e72e51fa147b6bfcce5fa6edb3de0834890e1bc4a5e7ab31",
+          "role": "mac",
+          "seq": 5,
+          "sig": "Ht8hoOntGnoDyCi1INO7Jiv6YXyfIMQC7UJdcdDRpFm1PhygegWF576eCJCZyscEqtId2aidGyqvhGotPitiAA",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "ecececececececececececececececececececececececececececececececec"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "bootstrapping": false,
+        "members": {
+          "founder": "10ba682c8ad13513971e8b56881aab8b",
+          "head": "3619dcc7719f893c8fcba0bab425417cdacfee86701c6b8690a58a3835d01f8d",
+          "home_id": "033d3d8a5bac4dd19e923eff937c2a37",
+          "len": 5,
+          "members": {
+            "10ba682c8ad13513971e8b56881aab8b": {
+              "admitted_at": "2026-09-06T00:00:00Z",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 1,
+              "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+              "id": "10ba682c8ad13513971e8b56881aab8b",
+              "name": "创始机",
+              "role": "desk",
+              "via_recovery": false,
+              "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+            },
+            "56fae12f7716462746a3a802817ca762": {
+              "admitted_at": "2026-08-31T23:59:60Z",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 4,
+              "ed": "66cd608b928b88e50e0efeaa33faf1c43cefe07294b0b87e9fe0aba6a3cf7633",
+              "id": "56fae12f7716462746a3a802817ca762",
+              "name": "设备56fa",
+              "role": "mac",
+              "via_recovery": false,
+              "x": "ecececececececececececececececececececececececececececececececec"
+            },
+            "b0066359d64f97eb279947feeb083a96": {
+              "admitted_at": "2026-09-06 00:01:00Z",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 2,
+              "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+              "id": "b0066359d64f97eb279947feeb083a96",
+              "name": "设备b006",
+              "revoked_at": "2026-09-28T23:59:59.9999999999Z",
+              "revoked_by": "10ba682c8ad13513971e8b56881aab8b",
+              "revoked_seq": 5,
+              "role": "phone",
+              "via_recovery": false,
+              "x": "edededededededededededededededededededededededededededededededed"
+            },
+            "e37abcd79efd08db94518a903952ffe9": {
+              "admitted_at": "2026-09-29T08:00:00+09:00",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 3,
+              "ed": "31debe55d37c722768b137131caa6087080b2e0b60b94bd785d14575cfa498bc",
+              "id": "e37abcd79efd08db94518a903952ffe9",
+              "name": "设备e37a",
+              "role": "phone",
+              "via_recovery": false,
+              "x": "e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8"
+            }
+          },
+          "pds": null,
+          "relay": null
+        }
+      },
+      "name": "timestamps_before_the_rules",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "9VFHx2B8rs50UAOVn9FspxqYBqErG4GcYdAOHsptwe5y-soxAEBq_E4o8QmJ7A3XlmybZ1E5u1p2t8BniL6ECA",
+          "ts": "2026-09-06T00:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "033d3d8a5bac4dd19e923eff937c2a37",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "033d3d8a5bac4dd19e923eff937c2a37107d1f4be726879475aaef676498f1fa",
+          "role": "phone",
+          "seq": 2,
+          "sig": "vVVPsoIOeuDDrdESNnKLpr6URniuljTB1GYHy9MgXHkyxZ5O_VaP8JzNeM72uEQcgAJ1Ie1Xt4tVGS_0Nu46DQ",
+          "ts": "2026-09-06 00:01:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "e37abcd79efd08db94518a903952ffe9",
+          "ed": "31debe55d37c722768b137131caa6087080b2e0b60b94bd785d14575cfa498bc",
+          "home_id": "033d3d8a5bac4dd19e923eff937c2a37",
+          "name": "设备e37a",
+          "op": "admit",
+          "prev": "4711ab6d2b1ee312a11ddddc37be1a1e200268a34a84339d36987ddf68be935d",
+          "role": "phone",
+          "seq": 3,
+          "sig": "cz80BVBHRKEgfBpWmAOt-auiRbawa_bvV7V5NUrtZZxv6Oz8_gYKZubrhbdiqecKuydRSEaLywLD22w2NMguAA",
+          "ts": "2026-09-29T08:00:00+09:00",
+          "x": "e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "56fae12f7716462746a3a802817ca762",
+          "ed": "66cd608b928b88e50e0efeaa33faf1c43cefe07294b0b87e9fe0aba6a3cf7633",
+          "home_id": "033d3d8a5bac4dd19e923eff937c2a37",
+          "name": "设备56fa",
+          "op": "admit",
+          "prev": "c4007e1683f848cc9344c5384dbb45090a2bde9d68844f6c74a80978bdc785b4",
+          "role": "mac",
+          "seq": 4,
+          "sig": "8ENG7k1fbT3dR2DH0py-v9w-DcY_oQ4n1wKPUReKpUhGlsHuBzR5VHesiPZ8YN1Z7X_W6pI_v2ersoLsxv6ABg",
+          "ts": "2026-08-31T23:59:60Z",
+          "x": "ecececececececececececececececececececececececececececececececec"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "",
+          "home_id": "033d3d8a5bac4dd19e923eff937c2a37",
+          "name": "",
+          "op": "revoke",
+          "prev": "ea25f9a6ac89ac0c69eb08c1f4aad8b9d17cca0f4ea23a3d19527594a48529b0",
+          "role": "",
+          "seq": 5,
+          "sig": "z12lh2ndKWyrAa-Rn8plP10UuGOfa9DnOW6dcCw2j8gqXYOEt_x3cHe5dBnpJrpxErNJIJuriSg3Oqem3ERwDg",
+          "ts": "2026-09-28T23:59:59.9999999999Z",
+          "x": ""
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 3 条：10ba682c8ad13513971e8b56881aab8b 的角色签不了接纳"
+      },
+      "name": "desk_admits_after_bootstrap",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "56fae12f7716462746a3a802817ca762",
+          "ed": "66cd608b928b88e50e0efeaa33faf1c43cefe07294b0b87e9fe0aba6a3cf7633",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备56fa",
+          "op": "admit",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "mac",
+          "seq": 3,
+          "sig": "vipoYOt-3bY5RWHDhRCga8DdabfDU1l5BqfnVm6YqR3SwreWJuj1-tM_uam1QT_7xhVofXtzXprNKscAoIv6Bw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "ecececececececececececececececececececececececececececececececec"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 4 条：10ba682c8ad13513971e8b56881aab8b 的角色签不了接纳"
+      },
+      "name": "bootstrap_never_reopens",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "",
+          "op": "revoke",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "",
+          "seq": 3,
+          "sig": "vNDF0kUm9pENc0kxBZQR0Vczfo-sNfefdeCrFjmz7qfdAEVA1N_Q6_VacjLCblUm00qyHe5Bj8J57DsguiYwAQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": ""
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "e37abcd79efd08db94518a903952ffe9",
+          "ed": "31debe55d37c722768b137131caa6087080b2e0b60b94bd785d14575cfa498bc",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备e37a",
+          "op": "admit",
+          "prev": "6391ec7dfa048fb5aeb45efa6f0ff45845663be77eef4e4433fe21d4a5814586",
+          "role": "phone",
+          "seq": 4,
+          "sig": "vYqyry3kVnyFWcDCt7wE1x_Fb3aQNJxj-iD27HBSDAlSJADvH3_TzF6RXhMQHwH11zucMDkon8dfAMLo5RrKAQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 4 条：10ba682c8ad13513971e8b56881aab8b 的角色签不了撤销"
+      },
+      "name": "desk_revokes_another",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "56fae12f7716462746a3a802817ca762",
+          "ed": "66cd608b928b88e50e0efeaa33faf1c43cefe07294b0b87e9fe0aba6a3cf7633",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备56fa",
+          "op": "admit",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "mac",
+          "seq": 3,
+          "sig": "pWmijyBWGRaLVdTIH938DTCcYqoB4wsdaXWyVMEFdJ3Gfx9_WkmaBnkXqP01RCA0mNiXN5FoyQolO7brw3_ZDQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "ecececececececececececececececececececececececececececececececec"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "",
+          "op": "revoke",
+          "prev": "855a716276314e7d51ac62bea4f5a3d70cd960626ae26f13097e9f3a12590751",
+          "role": "",
+          "seq": 4,
+          "sig": "qdrtaGVLgUApnmNTp8wYpKxdntLUbyynsGZ9IV4rCCpTLTha3wmAbkhS3kNUmOo0ElObOrlbJpuGlMq36405BA",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": ""
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 4 条：时刻早于前面照新规矩签的记录"
+      },
+      "name": "legacy_after_strict",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "9VFHx2B8rs50UAOVn9FspxqYBqErG4GcYdAOHsptwe5y-soxAEBq_E4o8QmJ7A3XlmybZ1E5u1p2t8BniL6ECA",
+          "ts": "2026-09-06T00:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "033d3d8a5bac4dd19e923eff937c2a37",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "033d3d8a5bac4dd19e923eff937c2a37107d1f4be726879475aaef676498f1fa",
+          "role": "phone",
+          "seq": 2,
+          "sig": "XOI5V_3WomWJfIHHur-clKsCIJxCqS-KF35AFIE3HwDfcsms6NL4Z8qzEu6K_2tiF3eZgEawr_Digs4enUBaDQ",
+          "ts": "2026-09-06T00:01:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "56fae12f7716462746a3a802817ca762",
+          "ed": "66cd608b928b88e50e0efeaa33faf1c43cefe07294b0b87e9fe0aba6a3cf7633",
+          "home_id": "033d3d8a5bac4dd19e923eff937c2a37",
+          "name": "设备56fa",
+          "op": "admit",
+          "prev": "8427e2dd54f0f7d6ef57617cecb3d4d8aef1fa6acaf2543563fe05adf5b270f9",
+          "role": "mac",
+          "seq": 3,
+          "sig": "VjHF4dWDP1ipYTUZvHZiGJ7wQNepju0YrxcUfX8lQ_WrZmNUw_N-53CkjpWLs5nqySLY6RCDDDh4bW0RAw7QDQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "ecececececececececececececececececececececececececececececececec"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "e37abcd79efd08db94518a903952ffe9",
+          "ed": "31debe55d37c722768b137131caa6087080b2e0b60b94bd785d14575cfa498bc",
+          "home_id": "033d3d8a5bac4dd19e923eff937c2a37",
+          "name": "设备e37a",
+          "op": "admit",
+          "prev": "2886662fad6d462315ad945cae28a77bea6f63419af7117ad8af57778378d574",
+          "role": "phone",
+          "seq": 4,
+          "sig": "EmvWnkpC0LlqNXBlnpSpWCiMZP-5Wg26_-KZCsSogYhPfvxbw-hPRVI0ymNW1vH4HjDSIDVp-lC_LJ3FqpQFCA",
+          "ts": "2026-09-06T00:01:00Z",
+          "x": "e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 4 条：168c59a54a0d5b6c6286758f1577df67 的角色签不了接纳"
+      },
+      "name": "unknown_role_is_powerless",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "168c59a54a0d5b6c6286758f1577df67",
+          "ed": "511c34a1a2cb521df16bb246b8de8e7997ce235c7e76b22a3d7503a24819dd8a",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备168c",
+          "op": "admit",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "toaster",
+          "seq": 3,
+          "sig": "qJKLDpZ-oGYMfiQyOGOOS2MvACCL1gP8TxJavVfYpO1jruUgohplGhk4VmpxZV09L1Ise381Kg_7j25KBQB_Dg",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9"
+        },
+        {
+          "by": "168c59a54a0d5b6c6286758f1577df67",
+          "device": "e37abcd79efd08db94518a903952ffe9",
+          "ed": "31debe55d37c722768b137131caa6087080b2e0b60b94bd785d14575cfa498bc",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备e37a",
+          "op": "admit",
+          "prev": "0d3a411e669cf14a814557fa8c7eb1cc05de0c6af004874a5112673eb42a13a0",
+          "role": "phone",
+          "seq": 4,
+          "sig": "5P7gMqkQvFE_M6bk3Y-cBOUQSV4QyXwm-WUheebLbuYcu2SYQn4IfVJoFQ0vABHfW-uDsBqOmTi4v_IhWvpyDA",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 4 条：7300c0ae1429cd153252736a781b78f4 的角色签不了接纳"
+      },
+      "name": "agent_cannot_admit",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "7300c0ae1429cd153252736a781b78f4",
+          "ed": "20828bf5c5bdcacb684863336c202fb5599da48be5596615742170705beca9f7",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备7300",
+          "op": "admit",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "agent",
+          "seq": 3,
+          "sig": "J6vLq7N-RdewTkUhXSFTTo-n5wJkpBFUZgDQi9U7wpaIZZrbEKsYk9tehgagh-HAhlOTnJa90LZKBPl9gvicDw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "ebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebeb"
+        },
+        {
+          "by": "7300c0ae1429cd153252736a781b78f4",
+          "device": "e37abcd79efd08db94518a903952ffe9",
+          "ed": "31debe55d37c722768b137131caa6087080b2e0b60b94bd785d14575cfa498bc",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备e37a",
+          "op": "admit",
+          "prev": "50606c321569f035f6a23bbd4239727864f4afcbf0b597bac4767d797a341001",
+          "role": "phone",
+          "seq": 4,
+          "sig": "nJi7hpkc_sGwA-gfIUveYUdIEktpAV-G69_WOQ4rG8k0cSVntsZVKctdVGkvYmB5zv7xH21CMJnib0rXq52PCQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 4 条：7300c0ae1429cd153252736a781b78f4 的角色签不了撤销"
+      },
+      "name": "agent_cannot_revoke_others",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "7300c0ae1429cd153252736a781b78f4",
+          "ed": "20828bf5c5bdcacb684863336c202fb5599da48be5596615742170705beca9f7",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备7300",
+          "op": "admit",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "agent",
+          "seq": 3,
+          "sig": "J6vLq7N-RdewTkUhXSFTTo-n5wJkpBFUZgDQi9U7wpaIZZrbEKsYk9tehgagh-HAhlOTnJa90LZKBPl9gvicDw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "ebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebeb"
+        },
+        {
+          "by": "7300c0ae1429cd153252736a781b78f4",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "",
+          "op": "revoke",
+          "prev": "50606c321569f035f6a23bbd4239727864f4afcbf0b597bac4767d797a341001",
+          "role": "",
+          "seq": 4,
+          "sig": "8CcdWDIMEUfz3kuy49NqXsY-SM0vC1J-voBnmKgFUIgZU4T-z--oKNsbvYoPTXjA1bf5GARnmxu7lUgfzVVYAw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": ""
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 3 条：10ba682c8ad13513971e8b56881aab8b 的角色签不了中继地址"
+      },
+      "name": "relay_by_desk_after_bootstrap",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "wss://relay.example/ws",
+          "op": "relay",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "",
+          "seq": 3,
+          "sig": "pXKye-6qeBYM6vYB0I_yJw7W2EGzImRXss7asPRYyMI_huBJLZWLoL8OgzmXe5Z59qePm2zpTn6s5R5XYOTwCg",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": ""
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 3 条：中继地址不是 ws(s)://"
+      },
+      "name": "relay_not_ws",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "https://relay.example",
+          "op": "relay",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "",
+          "seq": 3,
+          "sig": "uaNrXBuvrEVO7Ho1rrE1MhYghqFpv0-bWZMR0YmTfozggMd1UDuzJ4FHttIcqzs6YZvBTCCmz31DkVel-D_ABw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": ""
+        }
+      ]
+    },
+    {
+      "expect": {
+        "bootstrapping": false,
+        "members": {
+          "founder": "10ba682c8ad13513971e8b56881aab8b",
+          "head": "6cb12de85deab1209f928897b8e415f7c3979a0848b3ff7d98db445283cc5f04",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "len": 3,
+          "members": {
+            "10ba682c8ad13513971e8b56881aab8b": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 1,
+              "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+              "id": "10ba682c8ad13513971e8b56881aab8b",
+              "name": "创始机",
+              "role": "desk",
+              "via_recovery": false,
+              "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+            },
+            "b0066359d64f97eb279947feeb083a96": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "10ba682c8ad13513971e8b56881aab8b",
+              "admitted_seq": 2,
+              "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+              "id": "b0066359d64f97eb279947feeb083a96",
+              "name": "设备b006",
+              "role": "phone",
+              "via_recovery": false,
+              "x": "edededededededededededededededededededededededededededededededed"
+            },
+            "d7e1e084be213b01e506852af8198b99": {
+              "admitted_at": "2026-09-30T08:00:00Z",
+              "admitted_by": "b0066359d64f97eb279947feeb083a96",
+              "admitted_seq": 3,
+              "ed": "d54207da194977dcf46adbfec2bc2e75b52d5a8a42184fedfdc00024f0e3e8da",
+              "id": "d7e1e084be213b01e506852af8198b99",
+              "name": "设备d7e1",
+              "role": "recovery",
+              "via_recovery": false,
+              "x": "eaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaea"
+            }
+          },
+          "pds": null,
+          "relay": null
+        }
+      },
+      "name": "recovery_with_x",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "d7e1e084be213b01e506852af8198b99",
+          "ed": "d54207da194977dcf46adbfec2bc2e75b52d5a8a42184fedfdc00024f0e3e8da",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备d7e1",
+          "op": "admit",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "recovery",
+          "seq": 3,
+          "sig": "6fCohmo02p0d3CDrWlJGuznV8ievn8nNfibDcjzlBFNyPHU02wSLUK6PPySzpgiNoGhY4uRwuKXE1omXo_kIDQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaea"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 3 条：X25519 公钥不合法"
+      },
+      "name": "recovery_with_bad_x",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "d7e1e084be213b01e506852af8198b99",
+          "ed": "d54207da194977dcf46adbfec2bc2e75b52d5a8a42184fedfdc00024f0e3e8da",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备d7e1",
+          "op": "admit",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "recovery",
+          "seq": 3,
+          "sig": "ykuWre1cEYO77Hc7pjegY1YyB_xbU3iML3hZLFHwLr8oo9pDvB-kza78-9JzjAYMHoRtrFoyMzUta_jEBXEDDw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 1 条：创始设备的角色不能是 mac"
+      },
+      "name": "founder_mac",
+      "records": [
+        {
+          "by": "56fae12f7716462746a3a802817ca762",
+          "device": "56fae12f7716462746a3a802817ca762",
+          "ed": "66cd608b928b88e50e0efeaa33faf1c43cefe07294b0b87e9fe0aba6a3cf7633",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "mac",
+          "seq": 1,
+          "sig": "SCNkiZuFieEgk7jHnUmd3Mj52Wyr4Se4FN43o1tsbqMQT7XoHKMoIPjSGsp3SVgsWhV2AYQr20hFAkepZUYpBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "ecececececececececececececececececececececececececececececececec"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 1 条：创始设备的角色不能是 agent"
+      },
+      "name": "founder_agent",
+      "records": [
+        {
+          "by": "7300c0ae1429cd153252736a781b78f4",
+          "device": "7300c0ae1429cd153252736a781b78f4",
+          "ed": "20828bf5c5bdcacb684863336c202fb5599da48be5596615742170705beca9f7",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "agent",
+          "seq": 1,
+          "sig": "hMP1qWa3FRrgz9RrtNg3ixEyYp6m7IffBBbEZ1xJKeFLhHmFK7QSw0dF75HEIzHkzu7wgEpq-l3xsZRp70EnAQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "ebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebeb"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 2 条：签名验不过"
+      },
+      "name": "tampered_name",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "别的名字",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 2 条：59b2ad6131a74d03b530f63212af0b0a 不是在册成员，不能签"
+      },
+      "name": "stranger_signs",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "59b2ad6131a74d03b530f63212af0b0a",
+          "device": "e37abcd79efd08db94518a903952ffe9",
+          "ed": "31debe55d37c722768b137131caa6087080b2e0b60b94bd785d14575cfa498bc",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备e37a",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "JXIIIl97FVO5PkSKl4a2M9j2EI2Lnu9XEyReC5OWwkL4xWs8cnje3rL2G8SWADptUnmz73KHNoMD_NhIskkrDw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 5 条：b0066359d64f97eb279947feeb083a96 不是在册成员，不能签"
+      },
+      "name": "revoked_signer",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "56fae12f7716462746a3a802817ca762",
+          "ed": "66cd608b928b88e50e0efeaa33faf1c43cefe07294b0b87e9fe0aba6a3cf7633",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备56fa",
+          "op": "admit",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "mac",
+          "seq": 3,
+          "sig": "pWmijyBWGRaLVdTIH938DTCcYqoB4wsdaXWyVMEFdJ3Gfx9_WkmaBnkXqP01RCA0mNiXN5FoyQolO7brw3_ZDQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "ecececececececececececececececececececececececececececececececec"
+        },
+        {
+          "by": "56fae12f7716462746a3a802817ca762",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "",
+          "op": "revoke",
+          "prev": "855a716276314e7d51ac62bea4f5a3d70cd960626ae26f13097e9f3a12590751",
+          "role": "",
+          "seq": 4,
+          "sig": "9wpG70YNMPTTqCYsSJalXurt2xQ4ytoXuRXPuXd9lHekqcEZb28CCZ_9xg_g5D5DMHTOYm2k2SBgBWa621ngDg",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": ""
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "e37abcd79efd08db94518a903952ffe9",
+          "ed": "31debe55d37c722768b137131caa6087080b2e0b60b94bd785d14575cfa498bc",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备e37a",
+          "op": "admit",
+          "prev": "6b91dde6855dee76a5018aac7c75ba9c8f876a331630b3531b165d62593bd451",
+          "role": "phone",
+          "seq": 5,
+          "sig": "_WCSOcMiKx0NcaXjIyAu8TCEz0JOMmQzFgAi6uvfIp9ES7CF41Eqx59c-4tHmkJLxsMWgxwv0_3GJbn7kwuBBw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 3 条：序号不连续，期待 2"
+      },
+      "name": "seq_gap",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 3,
+          "sig": "oqq3O2uq8nj0yHEdzo2GUHKCL1F2ove2D6FaeG7HlFNgRavukILLdayzerotvhupxtY_wN0WpBpcxC13PBPvCA",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 2 条：prev 对不上上一条"
+      },
+      "name": "prev_mismatch",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+          "role": "phone",
+          "seq": 2,
+          "sig": "Zo_1bDv75JXI9jHvhWF2MAh3XdvLaJA3Wv0Tr9EEDqhd86nQ_tSBXHlWyiI9udrlCsIVAaJf2NY15nJ7R0wRBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 2 条：不是这个家的记录"
+      },
+      "name": "another_homes_record",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "a2454dacfa9e03b6b3358bec9707ea7e",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "WgHutWynKGgU9ZkSoafb16s-V_eZ3IPoxEqF-FgzHifsyi79zJagtyBsL3nxtfZizGrgu0w0z_IqCfP6_zpfAA",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 3 条：b0066359d64f97eb279947feeb083a96 已经在册"
+      },
+      "name": "admitted_twice",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "phone",
+          "seq": 3,
+          "sig": "cvJvwrzBSUh7WaDt_IcwzLgBvBGnMHx255pnjD7Ur2buh8EN2b9ka382r1TbMCaPjaNqf2XfTcZuFdJ1urfqDQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 3 条：59b2ad6131a74d03b530f63212af0b0a 不在册，无从撤销"
+      },
+      "name": "revoke_a_stranger",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "59b2ad6131a74d03b530f63212af0b0a",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "",
+          "op": "revoke",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "",
+          "seq": 3,
+          "sig": "_GagUG2EGLXotu33rv6MEFT6_xk9OtX21uWsP0jOybxG29Um9HjK2P1KzQB2lRcvvYtPEKMnV4OtwHpnM6g2Cw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": ""
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 3 条：不认识的操作 rename"
+      },
+      "name": "unknown_op",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "",
+          "op": "rename",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "",
+          "seq": 3,
+          "sig": "N7pAT7BJcNq6hYUaWFoGjLASVvnnTY6Up33YZwqXyB9iqTirj_5KN1x8eQ2cJ2ETjj-Mak_mO5F-8SMMfYDACw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": ""
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 3 条：10ba682c8ad13513971e8b56881aab8b 的角色签不了接纳"
+      },
+      "name": "unreadable_ts_counts_as_strict",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "9VFHx2B8rs50UAOVn9FspxqYBqErG4GcYdAOHsptwe5y-soxAEBq_E4o8QmJ7A3XlmybZ1E5u1p2t8BniL6ECA",
+          "ts": "2026-09-06T00:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "033d3d8a5bac4dd19e923eff937c2a37",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "033d3d8a5bac4dd19e923eff937c2a37107d1f4be726879475aaef676498f1fa",
+          "role": "phone",
+          "seq": 2,
+          "sig": "XOI5V_3WomWJfIHHur-clKsCIJxCqS-KF35AFIE3HwDfcsms6NL4Z8qzEu6K_2tiF3eZgEawr_Digs4enUBaDQ",
+          "ts": "2026-09-06T00:01:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "e37abcd79efd08db94518a903952ffe9",
+          "ed": "31debe55d37c722768b137131caa6087080b2e0b60b94bd785d14575cfa498bc",
+          "home_id": "033d3d8a5bac4dd19e923eff937c2a37",
+          "name": "设备e37a",
+          "op": "admit",
+          "prev": "8427e2dd54f0f7d6ef57617cecb3d4d8aef1fa6acaf2543563fe05adf5b270f9",
+          "role": "phone",
+          "seq": 3,
+          "sig": "TtejrXmN5YlZRmI2htfDvl54vWFT-Le3CYTgorMudlqPiHnEbLhaF_z1xcy0VO3snDbIBM-mDYVHCyH6BF23AQ",
+          "ts": "2026-09-06T00:01:00",
+          "x": "e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 3 条：10ba682c8ad13513971e8b56881aab8b 的角色签不了接纳"
+      },
+      "name": "bad_leap_second_counts_as_strict",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "9VFHx2B8rs50UAOVn9FspxqYBqErG4GcYdAOHsptwe5y-soxAEBq_E4o8QmJ7A3XlmybZ1E5u1p2t8BniL6ECA",
+          "ts": "2026-09-06T00:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "033d3d8a5bac4dd19e923eff937c2a37",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "033d3d8a5bac4dd19e923eff937c2a37107d1f4be726879475aaef676498f1fa",
+          "role": "phone",
+          "seq": 2,
+          "sig": "XOI5V_3WomWJfIHHur-clKsCIJxCqS-KF35AFIE3HwDfcsms6NL4Z8qzEu6K_2tiF3eZgEawr_Digs4enUBaDQ",
+          "ts": "2026-09-06T00:01:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "e37abcd79efd08db94518a903952ffe9",
+          "ed": "31debe55d37c722768b137131caa6087080b2e0b60b94bd785d14575cfa498bc",
+          "home_id": "033d3d8a5bac4dd19e923eff937c2a37",
+          "name": "设备e37a",
+          "op": "admit",
+          "prev": "8427e2dd54f0f7d6ef57617cecb3d4d8aef1fa6acaf2543563fe05adf5b270f9",
+          "role": "phone",
+          "seq": 3,
+          "sig": "UL1W9jOBN73Jo9XQCcDbPA5mUh0Nfo_tiht_uFoY6l_XoqzPYa0U8Xf8cntn_dCrMBqQgtp1TG67VkttwTZVCQ",
+          "ts": "2026-09-28T23:59:60Z",
+          "x": "e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 3 条：10ba682c8ad13513971e8b56881aab8b 的角色签不了接纳"
+      },
+      "name": "offset_24_counts_as_strict",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "9VFHx2B8rs50UAOVn9FspxqYBqErG4GcYdAOHsptwe5y-soxAEBq_E4o8QmJ7A3XlmybZ1E5u1p2t8BniL6ECA",
+          "ts": "2026-09-06T00:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "033d3d8a5bac4dd19e923eff937c2a37",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "033d3d8a5bac4dd19e923eff937c2a37107d1f4be726879475aaef676498f1fa",
+          "role": "phone",
+          "seq": 2,
+          "sig": "XOI5V_3WomWJfIHHur-clKsCIJxCqS-KF35AFIE3HwDfcsms6NL4Z8qzEu6K_2tiF3eZgEawr_Digs4enUBaDQ",
+          "ts": "2026-09-06T00:01:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "e37abcd79efd08db94518a903952ffe9",
+          "ed": "31debe55d37c722768b137131caa6087080b2e0b60b94bd785d14575cfa498bc",
+          "home_id": "033d3d8a5bac4dd19e923eff937c2a37",
+          "name": "设备e37a",
+          "op": "admit",
+          "prev": "8427e2dd54f0f7d6ef57617cecb3d4d8aef1fa6acaf2543563fe05adf5b270f9",
+          "role": "phone",
+          "seq": 3,
+          "sig": "wxHIEYvDmcTYLZkayH26Sfv4XODRoRVYuDshUyPB9duughA62IrBasLX9Ka-J0hGP-BMLjskr-7eLtR3KMXFBA",
+          "ts": "2026-09-06T00:01:00+24:00",
+          "x": "e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 1 条：签名验不过"
+      },
+      "name": "small_order_founder",
+      "records": [
+        {
+          "by": "01d0fabd251fcbbe2b93b4b927b26ad2",
+          "device": "01d0fabd251fcbbe2b93b4b927b26ad2",
+          "ed": "0100000000000000000000000000000000000000000000000000000000000000",
+          "home_id": "",
+          "name": "单位元",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": ""
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 4 条：签名验不过"
+      },
+      "name": "small_order_member_cannot_sign",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBStBk_drWZJeKy4nhHj5uPKqhCAO-yiqv9r4q7tw8FdCw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        },
+        {
+          "by": "b0066359d64f97eb279947feeb083a96",
+          "device": "01d0fabd251fcbbe2b93b4b927b26ad2",
+          "ed": "0100000000000000000000000000000000000000000000000000000000000000",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备e37a",
+          "op": "admit",
+          "prev": "83c261607af61d7a6bb9401b0609cb5c1558b63f31a463668d2457c1674096b5",
+          "role": "phone",
+          "seq": 3,
+          "sig": "4xYmqppG-coYUta6eCZ8uHYgJTBmmoOFG8Me61PTJlR-yWMnlcIvlkfNVSUQHfkyYTPxCXviLzO8kvGLC-W7AA",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": ""
+        },
+        {
+          "by": "01d0fabd251fcbbe2b93b4b927b26ad2",
+          "device": "e37abcd79efd08db94518a903952ffe9",
+          "ed": "31debe55d37c722768b137131caa6087080b2e0b60b94bd785d14575cfa498bc",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备e37a",
+          "op": "admit",
+          "prev": "904fcfe04c27ed3c71beec2dbd2e05baa769ac66d7fc26cfbcb91d4ef99ba254",
+          "role": "phone",
+          "seq": 4,
+          "sig": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8e8"
+        }
+      ]
+    },
+    {
+      "expect": {
+        "error": "第 2 条：签名验不过"
+      },
+      "name": "malleable_s",
+      "records": [
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "10ba682c8ad13513971e8b56881aab8b",
+          "ed": "d04ab232742bb4ab3a1368bd4615e4e6d0224ab71a016baf8520a332c9778737",
+          "home_id": "",
+          "name": "创始机",
+          "op": "genesis",
+          "prev": "",
+          "role": "desk",
+          "seq": 1,
+          "sig": "20fRvWYomCF0ngUZRtNSOO0LDr-tUocNo5JUjrKYF3XMTgbG3q8Z4-zqnLE5bBYRX1DjDdbCeLtYgKBwpkGMBQ",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "by": "10ba682c8ad13513971e8b56881aab8b",
+          "device": "b0066359d64f97eb279947feeb083a96",
+          "ed": "204040e364c10f2bec9c1fe500a1cd4c247c89d650a01ed7e82caba867877c21",
+          "home_id": "1069e4715980abade40b31e9fa497928",
+          "name": "设备b006",
+          "op": "admit",
+          "prev": "1069e4715980abade40b31e9fa4979288b80d577ea36e0ead9a13d3ceb683f75",
+          "role": "phone",
+          "seq": 2,
+          "sig": "RH_ktemFlEvu7drMF6lEBOVzAJZvXDHKiSTFjIx4nBSa2kQ6yMlb0IJVlrTB4MLfqhCAO-yiqv9r4q7tw8FdGw",
+          "ts": "2026-09-30T08:00:00Z",
+          "x": "edededededededededededededededededededededededededededededededed"
+        }
+      ]
+    }
+  ],
+  "rules_since": "2026-09-29T00:00:00Z",
+  "timestamps": [
+    {
+      "strict": true,
+      "ts": "2026-09-29T00:00:00Z"
+    },
+    {
+      "strict": false,
+      "ts": "2026-09-28T23:59:59.999999999Z"
+    },
+    {
+      "strict": false,
+      "ts": "2026-09-28T23:59:59.9999999999Z"
+    },
+    {
+      "strict": true,
+      "ts": "2026-09-28T16:00:00-08:00"
+    },
+    {
+      "strict": false,
+      "ts": "2026-09-29T08:00:00+09:00"
+    },
+    {
+      "strict": false,
+      "ts": "2026-09-29T00:00:00.000000001+00:01"
+    },
+    {
+      "strict": false,
+      "ts": "2026-09-28t12:00:00z"
+    },
+    {
+      "strict": false,
+      "ts": "2026-09-28 12:00:00Z"
+    },
+    {
+      "strict": false,
+      "ts": "2026-09-28x12:00:00Z"
+    },
+    {
+      "strict": false,
+      "ts": "2026-09-28\n12:00:00Z"
+    },
+    {
+      "strict": true,
+      "ts": "2026-09-28中12:00:00Z"
+    },
+    {
+      "strict": true,
+      "ts": "2026-09-2812:00:00Z"
+    },
+    {
+      "strict": true,
+      "ts": "2026-09-28T12:00:00"
+    },
+    {
+      "strict": true,
+      "ts": "2026-09-28T12:00Z"
+    },
+    {
+      "strict": true,
+      "ts": "2026-09-28T24:00:00Z"
+    },
+    {
+      "strict": true,
+      "ts": "2026-09-28T12:60:00Z"
+    },
+    {
+      "strict": true,
+      "ts": "2026-09-28T12:00:61Z"
+    },
+    {
+      "strict": true,
+      "ts": "2026-09-28T12:00:00+24:00"
+    },
+    {
+      "strict": true,
+      "ts": "2026-09-28T12:00:00+23:60"
+    },
+    {
+      "strict": false,
+      "ts": "2026-09-28T12:00:00+23:59"
+    },
+    {
+      "strict": false,
+      "ts": "2026-09-28T12:00:00-00:00"
+    },
+    {
+      "strict": true,
+      "ts": "2026-09-28T12:00:00.Z"
+    },
+    {
+      "strict": true,
+      "ts": "2026-02-29T12:00:00Z"
+    },
+    {
+      "strict": true,
+      "ts": "2028-02-29T12:00:00Z"
+    },
+    {
+      "strict": false,
+      "ts": "2024-02-29T12:00:00Z"
+    },
+    {
+      "strict": true,
+      "ts": "2026-00-10T12:00:00Z"
+    },
+    {
+      "strict": true,
+      "ts": "2026-13-10T12:00:00Z"
+    },
+    {
+      "strict": true,
+      "ts": "2026-09-00T12:00:00Z"
+    },
+    {
+      "strict": true,
+      "ts": "2026-09-31T12:00:00Z"
+    },
+    {
+      "strict": true,
+      "ts": "2026-09-30T23:59:60Z"
+    },
+    {
+      "strict": false,
+      "ts": "2026-08-31T23:59:60Z"
+    },
+    {
+      "strict": false,
+      "ts": "2026-08-31T23:59:60.5Z"
+    },
+    {
+      "strict": true,
+      "ts": "2026-08-30T23:59:60Z"
+    },
+    {
+      "strict": false,
+      "ts": "2026-09-01T05:29:60+05:30"
+    },
+    {
+      "strict": true,
+      "ts": "2026-08-31T23:59:60+00:01"
+    },
+    {
+      "strict": false,
+      "ts": "0000-01-01T00:00:00Z"
+    },
+    {
+      "strict": false,
+      "ts": "0000-01-01T05:29:60+05:30"
+    },
+    {
+      "strict": true,
+      "ts": "9999-12-31T23:59:59Z"
+    },
+    {
+      "strict": true,
+      "ts": "9999-12-31T23:59:60-00:01"
+    },
+    {
+      "strict": true,
+      "ts": "10000-01-01T00:00:00Z"
+    },
+    {
+      "strict": true,
+      "ts": " 2026-09-06T00:00:00Z"
+    },
+    {
+      "strict": true,
+      "ts": "2026-09-06T00:00:00Z "
+    },
+    {
+      "strict": true,
+      "ts": ""
+    },
+    {
+      "strict": true,
+      "ts": "２０２６-09-06T00:00:00Z"
+    },
+    {
+      "strict": true,
+      "ts": "2026-9-06T00:00:00Z"
+    },
+    {
+      "strict": true,
+      "ts": "+2026-09-06T00:00:00Z"
+    }
+  ]
+}

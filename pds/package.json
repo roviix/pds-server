@@ -1,0 +1,13 @@
+{
+  "name": "roviix-pds",
+  "version": "0.4.6",
+  "description": "Roviix 的 PDS（管曾经）：按设备签名认人、按成员链的角色放行，只写一次与条件写，存密文。零依赖。",
+  "type": "module",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "start": "node --no-warnings pds.mjs",
+    "test": "node --no-warnings --test"
+  }
+}

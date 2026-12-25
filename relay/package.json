@@ -1,0 +1,21 @@
+{
+  "name": "@roviix/relay",
+  "version": "0.4.6",
+  "description": "Roviix 中继：转发密文的 WebSocket 门铃 + 替不在线的收件人保管密文的小信箱 + 推送扇出。无数据库。",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "roviix-relay": "./relay.mjs"
+  },
+  "scripts": {
+    "start": "node relay.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "8.23.0"
+  }
+}

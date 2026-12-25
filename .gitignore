@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+*.p8
+*.pem
+*.key
+*.p12
+*.sqlite*
+data/
+secrets/
+push-tokens.json
+mailbox.json
+*service-account*.json
+*firebase-adminsdk*.json
+.DS_Store

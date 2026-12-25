@@ -1,0 +1,42 @@
+{
+  "desk": {
+    "device_id": "6a3803d5f059902a1c6dafbc9ba47292",
+    "ed_public": "8139770ea87d175f56a35466c34c7ecccb8d8a91b4ee37a25df60f5b8fc9b394",
+    "x_public": "219e4d800da968d2a5fcb009c784f4746c7138edb9ee4844b739e830b05cf424",
+    "x_secret": "6666666666666666666666666666666666666666666666666666666666666666"
+  },
+  "home_id": "fb221ce203fb105049e1d04715aa6deb",
+  "key_id": "e778109ebcb294f2",
+  "names": {
+    "block": "bb47bab2ad4af9bafb479b47d9ea88b2e",
+    "block_hash": "5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e",
+    "catalog": "catalog",
+    "catalog_page": "catalog-2026-w46",
+    "catalog_week": "2026-w46",
+    "head": "h11a996adf4a36ccaa345d85c83669726",
+    "image": "iba560e6c72dc33f24ce44cb004159c18",
+    "image_sha256": "5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e",
+    "judgment": "t1763100000000-5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e-6a3803d5f059902a1c6dafbc9ba47292",
+    "judgment_hash": "5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e",
+    "judgment_ms": "1763100000000",
+    "libraries": "libraries",
+    "name_key": "322d17318f6a172b45e70dc913d6974ea88cbf36676c3206a718b26601c81899",
+    "session_id": "s1",
+    "task": "k11827f631760abe49e6c40353c6a8b3d",
+    "task_slug": "m_1",
+    "tasks": "tasks",
+    "thread": "r60fd670adb043b0f0e408a313911a90b",
+    "thread_id": "t_1",
+    "threads": "threads"
+  },
+  "now": {
+    "body": "{\"machine\":{\"name\":\"你的 MacBook\"},\"v\":7}",
+    "content_key": "0909090909090909090909090909090909090909090909090909090909090909",
+    "name": "now",
+    "sealed": "{\"seal\":1,\"to\":[{\"k\":\"e778109ebcb294f2\",\"e\":\"c7LYt2qptTZgAyvI9di-46OuTjs6f9Sa3oH3NHo0qmg\",\"n\":\"DAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM\",\"c\":\"AloIxl53134eXR2l_l-GxCH0gk_U-xKG2TllOS4u86dl0nBKl9bq8RI-qH5TRP4Y\"},{\"k\":\"427ff2bd08c0c694\",\"e\":\"sweuhmDvrtTWpl9mQIlokupKHwB1VVxInRMSouFnfCg\",\"n\":\"Dg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4O\",\"c\":\"U1FSiLlEcyyV3zzgvJyalAVuUE0PtURlS1OqEkOKT-3wK2ZSLVW9pkw1830B6CPX\"}],\"n\":\"CgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoK\",\"c\":\"N0H19PSEkaXX5hJ6tXerS9F7T7WHIL1PbrSYdNe09OvndMDxQyeI68yeGqhsbh5z2kXt17JK5ydmOK5Lz-hHdcl7qRWugNcQbN7matjGxff_Ys1aGFOy0-IvbLsZL0dESyfaBHJe6I9WQTxRTLj-mAreXUMNA2IdO_O9NBzAk8rhC7_8ML7X-bX3I4wyWRyz7JzJl6OATVjC4jBn3zd1eyCrKvuN2ggi06dgpPg\"}"
+  },
+  "read": {
+    "public": "fb41b1fcf75c1227fa08876056a5ed07ac44fe0c116ec2de80b8e523959d7824",
+    "secret": "6565656565656565656565656565656565656565656565656565656565656565"
+  }
+}

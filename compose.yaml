@@ -1,0 +1,30 @@
+# Run from this directory with docker compose up -d --build.
+# Use a trusted TLS proxy that sets X-Forwarded-For and preserves PDS paths and queries.
+# Restrict access until the first device group is registered. See README.md.
+services:
+  relay:
+    build: ./relay
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8787:8787"
+    environment:
+      PUSH_TOKENS_FILE: /data/push-tokens.json
+      MAILBOX_FILE: /data/mailbox.json
+      TRUST_PROXY: "1"
+    volumes:
+      - relay-data:/data
+
+  pds:
+    build: ./pds
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8790:8790"
+    environment:
+      PDS_NEW_HOMES: first
+      PDS_QUOTA_BYTES: "2147483648"
+    volumes:
+      - pds-data:/data
+
+volumes:
+  relay-data:
+  pds-data:
